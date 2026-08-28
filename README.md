@@ -27,7 +27,7 @@ The computer generates a random number, and the player has to guess it correctly
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/yourusername/number-guessing-game.git
+https://github.com/pvnydv94/Number_guessing_game.git
 ```
 
 2. Open the project folder.
